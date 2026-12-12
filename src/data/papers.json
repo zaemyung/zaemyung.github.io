@@ -25,7 +25,9 @@
     "arxiv": "2612.11029",
     "abstract": "Sequential recommenders can improve recursively by generating synthetic sequences and retraining on them. To prevent errors from accumulating, Recursive Self-Improving Recommendation (RSIR) checks whether each generated sequence still predicts the user's real interactions. Even when individual sequences pass this test, popular items can account for a growing share of the synthetic data over successive iterations, eventually reducing recommendation accuracy. We introduce DRAFT (Distribution-Aware Score Adjustment and Rademacher-Sampled Fidelity Testing), which curbs this concentration by penalizing items generated more frequently than their share in the current training data. To reduce generation cost, DRAFT tests sequences in batches and estimates item ranks from a uniform sample of items, using a Rademacher error bound to determine the sample size. We also evaluate DRAFT-exact, which computes ranks over the full item catalog. Neither variant requires an additional model. Across three datasets and three backbone models, DRAFT-exact outperforms RSIR in all 18 comparisons, improving NDCG@20 by up to 4.3%. DRAFT also improves NDCG@20 over RSIR while achieving up to a 7.8x speedup in generation.",
     "abstract_source": "arxiv",
-    "tldr": "DRAFT penalizes overrepresented items and tests generated sequences in batches, improving recommendation accuracy while speeding up generation by up to 7.8×."
+    "tldr": "DRAFT penalizes overrepresented items and tests generated sequences in batches, improving recommendation accuracy while speeding up generation by up to 7.8×.",
+    "preview": "img/papers/kang-etal-2026-draft.png",
+    "preview_source": "figure"
   },
   {
     "id": "kim-etal-2026-meta",
